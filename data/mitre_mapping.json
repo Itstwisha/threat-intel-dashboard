@@ -1,0 +1,12 @@
+{
+    "tor": ["T1090"],
+    "anonymization": ["T1090"],
+    "botnet": ["T1583"],
+    "malware": ["T1059"],
+    "c2": ["T1071"],
+    "command and control": ["T1071"],
+    "phishing": ["T1566"],
+    "credential": ["T1110"],
+    "brute": ["T1110"],
+    "ransomware": ["T1486"]
+}

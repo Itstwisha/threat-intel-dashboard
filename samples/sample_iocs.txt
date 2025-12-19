@@ -1,0 +1,5 @@
+8.8.8.8
+185.220.101.1
+maliciousdomain.xyz
+b6245f0defe3506914448f5ed0bc8e7b
+

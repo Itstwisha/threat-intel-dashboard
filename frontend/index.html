@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threat Intelligence Dashboard</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+  <div class="max-w-4xl mx-auto py-10 px-4">
+    <h1 class="text-4xl font-bold text-center text-blue-700 mb-8">
+      Threat Intelligence Dashboard
+    </h1>
+
+    <!-- Input Section -->
+    <div class="bg-white p-6 rounded-xl shadow-lg">
+      <label class="text-lg font-semibold">Enter IOC (IP / Domain / Hash):</label>
+      <input id="ioc-input"
+             class="w-full mt-2 p-3 border rounded-lg focus:ring focus:ring-blue-300"
+             placeholder="Example: 185.220.101.1">
+
+      <button onclick="analyze()"
+              class="mt-4 w-full bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-lg font-bold">
+        Analyze IOC
+      </button>
+    </div>
+
+    <!-- Results -->
+    <div id="results" class="mt-8"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
